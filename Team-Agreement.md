@@ -31,7 +31,20 @@
 * Project management tool:
      * Trello 
 
-## 
+## Git Process
+* Project components on GitHub:
+     * All project components (where applicable) will reside in a shared GitHub repository.  
+* Repository sharing:
+     * All team members are members of the repository with full access.  
+* Git flow:
+     * TBD 
+* Pull request review work flow:
+     * TBD
+* PR review process:
+     * TBD
+
+
+
 
 
 
