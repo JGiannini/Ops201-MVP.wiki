@@ -1,1 +1,40 @@
 # Deliverable
+## Conflict Plan
+* Team conflict resolution process:
+     * Majority rules, team vote. Agree to approach each other with a respectful team. Any conflicts that can't be resolved internally will be brought to our instructor. 
+* Team contribution issues:
+     * If any one of us fees like the other isn't contributing then we bring it up and have a group discussion about it. Last step would be to take it outside the group. 
+* Conflict escalation policy:
+     * If the group can't resolve the issue internally through open and transparent discussion, then the issue will get escalated to our instructor. 
+
+## Communication Plan
+* Office hours:
+     * Zoom for team meeting space (Ben's account) between the hours of 5 PM - Midnight (as needed) during the week and Slack for sharing content.
+* After hours:
+     * Team members will communicate via Slack after hours (defined as before 6:30 PM or after 9:30 PM).
+     * Responses are not expected after hours to respect each other's time.
+* Strategy for ensuring everyone's voices are heard:
+     * Ensure every team member is in agreement before moving forward. Ensure every member has the opportunity to provide their input and lead tasks as needed. 
+
+## Work Plan
+* Describe how you will identify tasks:
+     * Identify tasks as a team based on the challenge provided.
+     * Map project expectations to the identified tasks.
+     * Create assignments to each team member based on the project mapping above.     
+* Describe how you will know when tasks are complete: 
+     * Team member walks rest of team through solution     
+     * Team provides input for improvement or clarity    
+     * Test completed task for functionality
+* Describe how you will manage work in general:
+     * We will track project completion in distinct stages via a project management tool (Trello)
+     * Stages: In progress, Submitted for review, Reviewed, Ready for release
+* Project management tool:
+     * Trello 
+
+## 
+
+
+
+
+ 
+
