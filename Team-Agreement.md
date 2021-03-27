@@ -1,3 +1,8 @@
+# Team Members
+* Ben Podawiltz
+* Jamie Giannini
+* Ray Caoagdan
+
 # Deliverable
 ## Conflict Plan
 * Team conflict resolution process:
