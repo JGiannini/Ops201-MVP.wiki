@@ -8,13 +8,13 @@
 * Team conflict resolution process:
      * Majority rules, team vote as needed. Team members agree to approach each other with a respectful tone. Any conflicts that can't be resolved internally will be brought to our class instructor. 
 * Team contribution issues:
-     * If any one of us fees like the other isn't contributing then we bring it up and have a group discussion about it. Last step would be to take it outside the group to our class instructor. 
+     * If any member of the team feels like the other isn't contributing then we bring it up and have a group discussion about it. Last step would be to take it outside the group to our class instructor. 
 * Conflict escalation policy:
      * If the group can't resolve the issue internally through open and transparent discussion, then the issue will get escalated to our instructor. 
 
 ## Communication Plan
 * Office hours:
-     * Zoom for team meeting space (Ben's account) between the hours of 5 PM - Midnight (as needed) during the week and Slack for sharing content.
+     * Google Hangouts for team meeting space between the hours of 5 PM - Midnight (as needed) during the week and Slack for sharing content. Specific team meeting time will be scheduled as needed.
 * After hours:
      * Team members will communicate via Slack after hours (defined as before 6:30 PM or after 9:30 PM).
      * Responses are not expected after hours to respect each other's time.
