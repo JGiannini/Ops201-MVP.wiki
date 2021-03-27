@@ -37,10 +37,10 @@
 * Repository sharing:
      * All team members are members of the repository with full access.  
 * Git flow:
-     * TBD 
+     * Each team member clones the repo to a local repository as needed and then adds, commits, and pushes updated content. 
 * Pull request review work flow:
      * TBD
-* PR review process:
+* Pull request review process:
      * TBD
 
 
